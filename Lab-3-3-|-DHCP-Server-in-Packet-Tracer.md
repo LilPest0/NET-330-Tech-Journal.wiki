@@ -22,4 +22,4 @@ ip helper-address 10.34.100.2
 
 ### Any issues you encountered
 * Assigning helper ip addresses had some initial difficulty, but I figured it out pretty easily
-* Once I finished the network, nothing could ping outside its subnet.
+* Once I finished the network, nothing could ping outside its subnet for some reason. It may have has something to do with a potential mistake in the setup

@@ -12,54 +12,54 @@
 ### Document in writing and submit the configuration required to set-up OSPF Authentication on Routers 1 through 4. List the specific configuration lines for each router.
 * West Router:
 ```
-#enable
-#configure terminal
-#(config) interface g0/0
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) exit
-#(config) interface g0/1
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) router ospf 1
-#(config-router) area 0 authentication message-digest
+enable
+conf t
+interface g0/0
+ip ospf message-digest-key 1 md5 password
+exit
+interface g0/1
+ip ospf message-digest-key 1 md5 password
+router ospf 1
+area 0 authentication message-digest
 ```
 
 * East Router:
 ```
-#enable
-#configure terminal
-#(config) interface g0/0
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) exit
-#(config) interface g0/1
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) router ospf 1
-#(config-router) area 0 authentication message-digest
+enable
+conf te
+interface g0/0
+ip ospf message-digest-key 1 md5 password
+exit
+interface g0/1
+ip ospf message-digest-key 1 md5 password
+router ospf 1
+area 0 authentication message-digest
 ```
 
 * Data Center:
 ```
-#enable
-#configure terminal
-#(config) interface g0/0
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) exit
-#(config) interface g0/1
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) exit
-#(config) interface g0/2
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) router ospf 1
-#(config-router) area 0 authentication message-digest
+enable
+conf t
+interface g0/0
+ip ospf message-digest-key 1 md5 password
+exit
+interface g0/1
+ip ospf message-digest-key 1 md5 password
+exit
+interface g0/2
+ip ospf message-digest-key 1 md5 password
+router ospf 1
+area 0 authentication message-digest
 ```
 
 * Border:
 ```
-#enable
-#configure terminal
-#(config) interface g0/0
-#(config-if) ip ospf message-digest-key 1 md5 password
-#(config-if) router ospf 1
-#(config-router) area 0 authentication message-digest
+enable
+conf t
+interface g0/0
+ip ospf message-digest-key 1 md5 password
+router ospf 1
+area 0 authentication message-digest
 ```
 
 ### Configure OSPF Authentication in the Packet Tracer file from the class lab. Submit the Packet Tracer file with OSPF Authentication in effect.
